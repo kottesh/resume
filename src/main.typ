@@ -40,7 +40,7 @@
 
     // Experience
     let experience = {
-        let kla-summer-date = [#translate-date(05, 2026) -- #current ]
+        let kla-summer-date = [#translate-date(05, 2026) -- #translate-date(07, 2026)]
         cventry(
             tl: [ *KLA Coporation* ],
             tr: kla-summer-date,
