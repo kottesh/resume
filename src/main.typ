@@ -40,7 +40,7 @@
 
     // Experience
     let experience = {
-        let kla-summer-date = [#translate-date(06, 2026) -- #current ]
+        let kla-summer-date = [#translate-date(05, 2026) -- #current ]
         cventry(
             tl: [ *KLA Coporation* ],
             tr: kla-summer-date,
@@ -70,7 +70,19 @@
                 2026,
             )]
         cventry(
-            tl: [ *Melinia'26* ],
+            tl: [
+                *Melinia'26*
+                #iconlink(
+                    "https://melinia.in",
+                    label: "",
+                    icon: arrow-up-right,
+                )
+                #iconlink(
+                    "https://github.com/Melinia-CIT/melinia-26",
+                    label: "",
+                    icon: github,
+                )
+            ],
             tr: melinia-date,
             bl: [ _Technical Lead_ ],
         )[
