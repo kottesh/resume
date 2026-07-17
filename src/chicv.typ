@@ -75,9 +75,9 @@
         ),
     )
     set list(indent: 3pt)
-    set text(size: 9.8pt, font: the-font)
-    set page(margin: (left: 1cm, right: 1cm, top: 1cm, bottom: 0.6cm))
-    set par(justify: true, spacing: 1.1em)
+    set text(size: 9.6pt, font: the-font)
+    set page(margin: (left: 1cm, right: 1cm, top: 0.7cm, bottom: 0.4cm))
+    set par(justify: true, spacing: 0.95em)
 
     body
 }

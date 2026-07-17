@@ -42,17 +42,17 @@
     let experience = {
         let kla-summer-date = [#translate-date(05, 2026) -- #translate-date(07, 2026)]
         cventry(
-            tl: [ *KLA Coporation* ],
+            tl: [ *KLA Corporation* ],
             tr: kla-summer-date,
             bl: [ _Software Engineer Intern_ ],
             br: [ _Chennai, India_ ],
         )[
-            - Built a *minimal visualization dashboard* backed by a custom *JSON DSL query engine* that validates user-selected fields and compiles requests into *T-SQL*.
-            - Developed an *automated daily activity reporting service* on top of *Devin* with a custom *SKILL package*.
+            - Engineered a *visualization dashboard* with a custom *JSON DSL query engine* that validates user-defined fields and compiles queries into *T-SQL*, reducing ad-hoc reporting time for internal teams.
+            - Automated daily activity reporting by building a custom *SKILL package* integrated with *Devin*, streamlining manual reporting workflows.
         ]
         let kla-date = [#translate-date(05, 2025) -- #translate-date(11, 2025)]
         cventry(
-            tl: [ *KLA Coporation* ],
+            tl: [ *KLA Corporation* ],
             tr: kla-date,
             bl: [ _Software Engineer Intern_ ],
             br: [ _Chennai, India_ ],
@@ -103,9 +103,9 @@
                 icon: github,
             ),
         )[
-            - Built an MCP server for the CIT results portal, with tools for retrieving student profiles, results, hall tickets, and PDFs.
-            - Fetched portal pages with httpx and parsed HTML using BeautifulSoup to return structured data.
-            - Secured student sessions using HMAC-signed tokens for authenticated portal access.
+            - Built an *MCP server* for the CIT results portal, with tools for retrieving *student profiles, results, hall tickets, and PDFs*.
+            - Fetched portal pages with *httpx* and parsed HTML using *BeautifulSoup* to return structured data.
+            - Secured student sessions using *HMAC-signed tokens* for authenticated portal access.
         ]
     }
 
@@ -118,9 +118,9 @@
                 icon: github,
             ),
         )[
-            - Built a Bitcask-style KV store in Rust with append-only segments, KeyDir indexing, O(1) reads, and tombstone deletes.
-            - Designed CRC32-validated records and hint files for fast rebuilds with corrupted/truncated write handling.
-            - Implemented crash-safe compaction that rewrites live keys through a temporary file-set and removes stale records.
+            - Built a *Bitcask-style KV store* in *Rust* with append-only segments, KeyDir indexing, *O(1) reads*, and tombstone deletes.
+            - Designed *CRC32-validated records* and hint files for fast rebuilds with corrupted/truncated write handling.
+            - Implemented *crash-safe compaction* that rewrites live keys through a temporary file-set and removes stale records.
         ]
     }
 
@@ -151,9 +151,8 @@
                 icon: github,
             ),
         )[
-            - A CHIP-8 interpreter in C++ that is fully compliant with the original specification.
-            - Supports all the quirks of the original CHIP-8 platform to enable running older ROMs.
-            - Uses SDL2 for rendering, simulating the 64x32 pixel monochrome display of the original CHIP-8.
+            - Implemented a fully spec-compliant *CHIP-8 interpreter* in *C++* with *SDL2* rendering, supporting all original opcodes and platform quirks for legacy ROM compatibility.
+            - Recreated the original platform's *64x32 monochrome display* and input behavior with a portable *CMake* build.
         ]
     }
 
@@ -229,7 +228,7 @@
     // Skills
     let skills = {
         let devTools = {
-            let tools = ("GNU/Linux(Arch, Ubuntu)", "Git", "Docker", "Vim")
+            let tools = ("Linux (Arch, Ubuntu)", "Git", "Docker", "CI/CD", "Vim")
             [- *Developer Tools:* #tools.join(", ")]
         }
         let progLang = {
@@ -237,7 +236,7 @@
         }
         let frameWorks = {
             [
-                - *Frameworks:* React JS, Vue JS, Tailwind CSS, Flask, FastAPI, Zola, OpenAI Agents SDK, Langchain
+                - *Frameworks & APIs:* React.js, Vue.js, Tailwind CSS, Flask, FastAPI, REST APIs, MCP, OpenAI Agents SDK, LangChain
             ]
         }
         let databases = {
