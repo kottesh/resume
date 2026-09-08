@@ -27,3 +27,12 @@ jobs:
           r2-bucket: ${{ secrets.R2_BUCKET }}
           source-dir: result/
           destination-dir: f/
+
+      - name: Purge Cloudflare cache
+        run: |
+          curl -sS -X POST \
+            "https://api.cloudflare.com/client/v4/zones/${{ secrets.CF_ZONE_ID }}/purge_cache" \
+            -H "Authorization: Bearer ${{ secrets.CF_PURGE_TOKEN }}" \
+            -H "Content-Type: application/json" \
+            --data '{"files":["https://cdn.kottesh.xyz/f/resume.pdf"]}' \
+            --fail-with-body
