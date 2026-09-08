@@ -86,10 +86,14 @@
             tr: melinia-date,
             bl: [ _Technical Lead_ ],
         )[
-            - Led a team of *6* to design and deliver the *end-to-end tech infrastructure* for *Melinia'26*, including full system architecture and deployment *from scratch*.
-            - Developed a *QR-based check-in system* enabling *instant team-wide entry*, significantly improving *on-ground operational efficiency*.
-            - Architected and developed the event website (*Userland + Outreach*), owning the complete *Outreach flow* for a seamless participant experience.
-            - Built and deployed *scalable backend systems* with *secure authentication*, *CI/CD pipelines*, and *mail servers (Mailcow)* on *Hetzner VPS*, handling *1000+ users* during the event.
+            // - Led a team of *6* to design and deliver the *end-to-end tech infrastructure* for *Melinia'26*, including full system architecture and deployment *from scratch*.
+            // - Developed a *QR-based check-in system* enabling *instant team-wide entry*, significantly improving *on-ground operational efficiency*.
+            // - Architected and developed the event website (*Userland + Outreach*), owning the complete *Outreach flow* for a seamless participant experience.
+            // - Built and deployed *scalable backend systems* with *secure authentication*, *CI/CD pipelines*, and *mail servers (Mailcow)* on *Hetzner VPS*, handling *1000+ users* during the event.
+            - Led a team of *6* to architect and ship the *end-to-end infrastructure* for *Melinia'26*, owning backend and production ops.
+            - Deployed a *load-balanced backend* of *4 API instances* behind a *Caddy reverse proxy*, orchestrated via *Docker Compose*, serving *1000+ concurrent users*.
+            - Built the *TypeScript/Hono REST API* on *PostgreSQL* and *Redis*, with *BullMQ* workers and *AWS SES* email.
+            - Set up *CI/CD* (*GitHub Actions*) and an *observability stack* (*Prometheus, Grafana, Alertmanager*) for automated deploys and monitoring.
         ]
     }
 
@@ -227,26 +231,27 @@
 
     // Skills
     let skills = {
-        let devTools = {
-            let tools = ("Linux (Arch, Ubuntu)", "Git", "Docker", "CI/CD", "Vim")
-            [- *Developer Tools:* #tools.join(", ")]
+        let languages = {
+            [- *Languages:* C/C++, Python, TypeScript, JavaScript ]
         }
-        let progLang = {
-            [- *Programming Languages:* C/C++, Python, JavaScript, TypeScript]
+        let backend = {
+            [- *Frameworks & APIs:* React.js, Tailwind CSS, Hono, FastAPI, Flask, REST APIs]
         }
-        let frameWorks = {
-            [
-                - *Frameworks & APIs:* React.js, Vue.js, Tailwind CSS, Flask, FastAPI, REST APIs, MCP, OpenAI Agents SDK, LangChain
-            ]
+        let ai = {
+            [- *AI & Tooling:* MCP, AI Agents, OpenAI Agents SDK, LangChain, Pi, Opencode ]
         }
-        let databases = {
-            [- *Databases:* SQLite, MongoDB, Redis, Oracle DB, Chroma DB]
+        let dataStores = {
+            [- *Data Stores:* PostgreSQL, SQLite, MongoDB, Redis, Chroma DB ]
+        }
+        let infra = {
+            [- *Infra & DevOps:* Linux, Docker, Docker Compose, CI/CD (GitHub Actions), Caddy, Prometheus, Grafana, AWS (S3, SES), Git, Vim]
         }
 
-        progLang
-        frameWorks
-        databases
-        devTools
+        languages
+        backend
+        ai
+        dataStores
+        infra
     }
 
     // Achievements
