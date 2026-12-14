@@ -126,9 +126,9 @@
         icon: github,
       ),
     )[
-      - Built a *Bitcask-style KV store* in *Rust* with append-only segments, KeyDir indexing, *O(1) reads*, and tombstone deletes.
-      - Designed *CRC32-validated records* and hint files for fast rebuilds with corrupted/truncated write handling.
-      - Implemented *crash-safe compaction* that rewrites live keys through a temporary file-set and removes stale records.
+      - Built a *Bitcask-style key-value store* with append-only segments, KeyDir indexing, *O(1)* reads, and tombstone deletes.
+      - Added *CRC32* record validation and hint files for faster rebuilds and handling of corrupted or truncated writes.
+      - Implemented crash-safe compaction that rewrites live keys to temporary files before removing stale records.
     ]
   }
 
